@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NewProj" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F9FAFB</item>
+        <item name="android:navigationBarColor">#F9FAFB</item>
+    </style>
+
+    <style name="Theme.NewProj" parent="Base.Theme.NewProj" />
+</resources>
